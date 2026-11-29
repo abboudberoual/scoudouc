@@ -1,0 +1,65 @@
+{
+  "id": "T-011-3",
+  "ticket": "T-011",
+  "type": "scout",
+  "tier": "code",
+  "critical": false,
+  "goal": "Download the NAR certified-motor list page and linked cert sheets for Estes C6, Estes E12, AeroTech E12, AeroTech G8, Quest C6, Apogee C6 (nar.org is 403 from the cloud). Save files only; the builder reads the numbers.",
+  "inputs": [
+    "https://www.nar.org/standards-and-testing-committee/nar-certified-motors/"
+  ],
+  "output_path": "results/T-011-3/output.json",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "files"
+    ],
+    "properties": {
+      "files": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "motor",
+            "url",
+            "path",
+            "fetched_at",
+            "http_status"
+          ],
+          "properties": {
+            "motor": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "path": {
+              "type": "string"
+            },
+            "fetched_at": {
+              "type": "string"
+            },
+            "http_status": {
+              "type": "integer"
+            }
+          }
+        }
+      }
+    }
+  },
+  "acceptance": "python -c \"import json,os;d=json.load(open('results/T-011-3/output.json'));f=[x for x in d['files'] if x['http_status']==200 and os.path.getsize(x['path'])>1000];assert len(f)>=1,f\"",
+  "budget": {
+    "minutes": 10,
+    "tokens": 0,
+    "attempts": 1
+  },
+  "escalate_if": [
+    "acceptance_fails_twice",
+    "budget_exhausted"
+  ],
+  "needs_browser": false,
+  "created_by": "library-builder (nightly 2026-11-29)",
+  "created_at": "2026-11-29T08:20:00Z",
+  "status": "queued",
+  "note": "Replaces the stale T-011-2 remainder. If nar.org also blocks the laptop, mark the result failed with http_status and stop; do not substitute other sites."
+}

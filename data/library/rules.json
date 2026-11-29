@@ -271,5 +271,81 @@
     "review": "opus",
     "flag": "No site distance or altitude number in the CARs for model rockets; the C 120 m / D 150 m / E-G 300 m distances in T-012 are not in ss. 602.43-602.45 and still need a source.",
     "review_note": "2026-11-28 Opus reviewer subagent checked text verbatim against the saved Justice Laws pages and the machine fields; fixes applied (307 authority, 321(2) fields + flag, 602.43 flag)."
+  },
+  {
+    "id": "CA-CAR-101.01-MR",
+    "authority": "Canadian Aviation Regulations (SOR/96-433), Part I Subpart 1",
+    "section": "s. 101.01(1), definition of model rocket",
+    "text": "model rocket means a rocket that (a) is equipped with model rocket motors that will not generate a total impulse exceeding 160 N.s, (b) has a gross weight, including motors, not exceeding 1 500 g (3.3 pounds), and (c) is equipped with a parachute or other device capable of retarding its descent;",
+    "machine": {
+      "max_total_impulse_Ns": 160,
+      "impulse_scope": "not stated; plural 'motors' + 'total impulse' suggests all motors combined, so plan conservatively for <= 160 N.s combined",
+      "max_gross_mass_g_incl_motors": 1500,
+      "descent_device_required": true,
+      "descent_device_examples": [
+        "parachute",
+        "other device capable of retarding its descent"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/page-1.html",
+        "date": "2026-11-29",
+        "what": "s. 101.01 definition verbatim"
+      }
+    ],
+    "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/page-1.html",
+    "source_date": "2026-11-29",
+    "tier": "single-source",
+    "review": "opus",
+    "flag": "Rockets outside this definition (> 160 N·s total, > 1 500 g, or no descent device) are not 'model rockets' and lose the CAR 602.43-602.44 no-authorization path. Whether a landing motor counts as an 'other device capable of retarding its descent' is not settled by the text; carry a parachute to stay clearly inside the definition.",
+    "review_note": "2026-11-29 Opus reviewer subagent checked text verbatim against saved Justice Laws pages; fixes applied (101.01 impulse_scope and flag; 309 field rename)."
+  },
+  {
+    "id": "CA-EXP-309",
+    "authority": "Explosives Regulations, 2013 (SOR/2013-211), Part 15 Div. 1, as amended to SOR/2026-206",
+    "section": "s. 309",
+    "text": "309 In this Division, unless otherwise indicated, a reference to a rocket motor, a reloading kit or an igniter is a reference to a model rocket motor, a reloading kit for a model rocket motor or an igniter for a model rocket motor.",
+    "machine": {
+      "default_meaning_in_div_1": [
+        "model rocket motor",
+        "model rocket motor reloading kit",
+        "model rocket motor igniter"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2013-211/page-25.html",
+        "date": "2026-11-29",
+        "what": "s. 309 verbatim"
+      }
+    ],
+    "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2013-211/page-25.html",
+    "source_date": "2026-11-29",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-29 Opus reviewer subagent checked text verbatim against saved Justice Laws pages; fixes applied (101.01 impulse_scope and flag; 309 field rename)."
+  },
+  {
+    "id": "CA-EXP-316-2",
+    "authority": "Explosives Regulations, 2013 (SOR/2013-211), Part 15 Div. 1, as amended to SOR/2026-206",
+    "section": "s. 316(2)",
+    "text": "(2) A seller must not sell more rocket motors, reloading kits or igniters to an unlicensed buyer than the buyer is authorized by this Division to store.",
+    "machine": {
+      "per_purchase_limit_unlicensed": "equal to the buyer's storage limit under Division 1 (see CA-EXP-320-1, CA-EXP-320-2)",
+      "separate_per_purchase_cap": null
+    },
+    "sources": [
+      {
+        "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2013-211/page-25.html",
+        "date": "2026-11-29",
+        "what": "s. 316(2) verbatim"
+      }
+    ],
+    "source_url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2013-211/page-25.html",
+    "source_date": "2026-11-29",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-29 Opus reviewer subagent checked text verbatim against saved Justice Laws pages; fixes applied (101.01 impulse_scope and flag; 309 field rename)."
   }
 ]

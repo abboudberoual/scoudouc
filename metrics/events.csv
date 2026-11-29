@@ -53,3 +53,4 @@ ts,ticket,vehicle,tier,task_type,size,actor,event,tokens_in,tokens_out,cache_rea
 2026-11-28T07:40:00Z,,Program,3,regression,S,sim-builder,check_regression,,,,,,,1,usage_unavailable; no sim/ or motors.json change since eb92af2; no approved tickets; no-op run (row not committed)
 2026-11-28T10:10:00Z,,Program,3,procurement,S,procurement-builder,buy_check,,,,,,,,usage_unavailable; no-op: 4 buy tickets, 0 candidates, 0 used wins
 2026-11-28T10:40:00Z,,Program,3,retry,S,retry,run_retry,,,,,,,1,usage_unavailable; all 4 builders reported, none blocked; no approved tickets; jobs T-011-2 and T-012-1 marked stale (no Haiku redo: delivered / size M); appended 3 no-op rows
+2026-11-29T08:25:00Z,T-012,Program,3,library,M,library-builder,rules_added,,,,,,,,usage_unavailable; 3 verbatim rules (CAR 101.01, SOR 309, 316(2)), review: opus subagent 17453 tokens; job T-011-3 written; no vendors.json for stock check
