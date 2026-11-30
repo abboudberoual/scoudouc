@@ -347,5 +347,368 @@
     "tier": "single-source",
     "review": "opus",
     "review_note": "2026-11-29 Opus reviewer subagent checked text verbatim against saved Justice Laws pages; fixes applied (101.01 impulse_scope and flag; 309 field rename)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-SITE",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Minimum Launch Site Dimensions (table flattened; header words and cells verbatim, '/' and ';' separators ours)",
+    "text": "Installed Total Impulse (Newton-seconds) / Equivalent Engine Type / Minimum Site Dimension (feet) (meters): 0.00 - 1.25 1/4A & 1/2A 50 15; 1.26 – 2.50 A 100 30; 2.51 – 5.00 B 200 60; 5.01 – 10.00 C 400 120; 10.01 – 20.00 D 500 150; 20.01 – 40.00 E 1000 300; 40.01 – 80.00 F 1000 300; 80.01 – 160.00 G 1000 300",
+    "machine": {
+      "basis": "installed total impulse (sum of all motors in the model)",
+      "min_site_dimension_m": [
+        {
+          "max_Ns": 1.25,
+          "m": 15
+        },
+        {
+          "max_Ns": 2.5,
+          "m": 30
+        },
+        {
+          "max_Ns": 5.0,
+          "m": 60
+        },
+        {
+          "max_Ns": 10.0,
+          "m": 120
+        },
+        {
+          "max_Ns": 20.0,
+          "m": 150
+        },
+        {
+          "max_Ns": 40.0,
+          "m": 300
+        },
+        {
+          "max_Ns": 80.0,
+          "m": 300
+        },
+        {
+          "max_Ns": 160.0,
+          "m": 300
+        }
+      ],
+      "legal_status": "club safety code; the CARs give no site distance (see CA-CAR-602.45)",
+      "flag": "Two-motor landing vehicle: installed impulse = climb + landing motor (e.g. 2 x E = up to 80 N·s → 300 m). The code does not say whether 'dimension' is a diameter, side or radius: treat it as the field's shortest side.",
+      "min_site_dimension_ft": [
+        50,
+        100,
+        200,
+        400,
+        500,
+        1000,
+        1000,
+        1000
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "table verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-1",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 1 Construction",
+    "text": "I will always build my model rocket using only lightweight materials such as paper, wood, plastics or rubber without any metal airframe components. My model shall include aerodynamic surfaces or a mechanism to assure a safe, stable flight.",
+    "machine": {
+      "metal_airframe_components": false,
+      "flag": "Could catch metal gimbal, leg or motor-mount parts: check each before flight.",
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 1 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-2",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 2 Motors",
+    "text": "I will only use rocket motors and reloads approved by Natural Resources Canada, Explosives Regulatory Division (NRC/ERD). I will store these motors in a safe and secure manner as described by the manufacturer and NRC/ERD. I will never subject these motors to excessive shock or extremes of temperature. I will not attempt to use, alter, or reload commercial rocket motors, except as instructed by the manufacturer.",
+    "machine": {
+      "nrcan_approved_motors_only": true,
+      "alter_or_reload_commercial_motors": "only as the manufacturer instructs",
+      "flag": "Rules out modifying the landing motor (e.g. drilling, cutting grain or nozzle).",
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 2 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-3",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 3 Recovery",
+    "text": "My model rocket will always use a recovery system to return it safely to the ground so that my model rocket may be reflown. I shall prepare the recovery system with due care to assure that it will properly deploy.",
+    "machine": {
+      "recovery_system_required": true,
+      "flag": "Whether a propulsive landing counts as a 'recovery system' is not stated; carry a parachute (same open question as CA-CAR-101.01-MR).",
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 3 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-4",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 4 Weight Limits",
+    "text": "My model rocket will not weigh more than 1500 grams at lift-off, and the model rocket engine(s) will contain no more than 125 grams of propellant and produce no more than 160 N-s combined total-impulse.",
+    "machine": {
+      "max_liftoff_mass_g": 1500,
+      "max_propellant_g_combined": 125,
+      "max_total_impulse_Ns_combined": 160,
+      "legal_status": "club safety code, not law",
+      "flag": "Limits are combined over all motors and the whole vehicle: avionics + climb + landing motor must stay ≤ 1500 g and ≤ 125 g propellant."
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 4 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-5",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 5 Firing System",
+    "text": "I will always use a remote electrical system to ignite the model rocket engine(s). My firing system will include an ignition switch that returns to \"off\" when released, and a safety interlock to prevent accidental ignition. I will never leave the safety interlock key in my firing system between launches.",
+    "machine": {
+      "remote_electrical_ignition": true,
+      "momentary_ignition_switch": true,
+      "safety_interlock_key": true,
+      "key_removed_between_launches": true,
+      "flag": "Applies to the ground launch controller. Onboard (landing-motor) ignition is not addressed; CLAUDE.md arm-step + physical arm switch rule still applies.",
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 5 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-6",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 6 Launch System",
+    "text": "My model rocket will always be launched from a stable platform having a device to initially guide its motion. My launcher will have a jet deflector to prevent motor exhaust from directly contacting the ground. To protect myself and other from eye injury, I will position the launch rod or rail so that the upper end is above eye level, or else I will place a large guard on the upper end between launches.",
+    "machine": {
+      "guide_device_required": true,
+      "jet_deflector_required": true,
+      "rod_top_above_eye_level_or_guard": true,
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 6 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-8",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 8 Launch Conditions",
+    "text": "I will never launch model rockets in high winds or in conditions of low visibility which may impair the observation of my model rocket in flight, or in a direction below 30 degrees from the vertical.",
+    "machine": {
+      "max_angle_from_vertical_deg": 30,
+      "no_high_wind": true,
+      "no_low_visibility": true,
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 8 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-9",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 9 Launch Safety",
+    "text": "I will remain at least 5 meters away from any model about to be launched. I will always announce to persons within the launch site that I am about to launch my model rocket, and I shall give a loud countdown of at least 5 seconds duration. I shall immediately remove the safety interlock key from my firing system after the launch of my model rocket.",
+    "machine": {
+      "min_standoff_m": 5,
+      "min_countdown_s": 5,
+      "announce_launch": true,
+      "remove_key_after_launch": true,
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 9 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-10",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 10 Misfires",
+    "text": "In the event of an ignition misfire, I shall not immediately approach my model rocket but remove the safety interlock key and remain back for a safe period until assured that no ignition will occur.",
+    "machine": {
+      "approach_after_misfire": "only after removing the key and waiting a safe period",
+      "flag": "A landing motor that fails to light comes down live: treat the landed vehicle as a misfire.",
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 10 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
+  },
+  {
+    "id": "CA-CARACF-MRSC-14",
+    "authority": "Canadian Association of Rocketry (CAR/ACF) Model Rocketry Safety Code, v1.0 (12 Oct 2025) — club code, not law",
+    "section": "Rule 14 Pre Flight Tests",
+    "text": "Whenever possible, I will always test the stability, operation and reliability of my model rocket designs prior to flight. I will launch unproven designs in complete isolation from other persons.",
+    "machine": {
+      "test_before_flight": true,
+      "unproven_designs_in_isolation": true,
+      "flag": "Every first flight of the landing vehicle is an unproven design: nobody else near.",
+      "legal_status": "club safety code, not law"
+    },
+    "sources": [
+      {
+        "url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+        "date": "2026-11-30",
+        "what": "Rule 14 verbatim (PDF, copy in data/library/raw/)"
+      },
+      {
+        "url": "https://www.canadianrocketry.org/en/regulations/model-rocketry",
+        "date": "2026-11-30",
+        "what": "same text on the CAR/ACF web page (same publisher, not independent)"
+      }
+    ],
+    "source_url": "https://www.canadianrocketry.org/resources/Documents/car_model_rocketry_safety_code_v10_20251012.pdf",
+    "source_date": "2026-11-30",
+    "tier": "single-source",
+    "review": "opus",
+    "review_note": "2026-11-30 Opus reviewer subagent checked text verbatim against the saved PDF; fixes applied (flattened-table note, ft column, dimension flag, legal_status, combined-mass flag, rules 1/2/6/8/10/14 added)."
   }
 ]

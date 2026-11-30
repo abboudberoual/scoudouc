@@ -58,3 +58,6 @@ ts,ticket,vehicle,tier,task_type,size,actor,event,tokens_in,tokens_out,cache_rea
 2026-11-29T09:17:00Z,,Program,3,build,S,code-builder,run_noop,,,,,,,,usage_unavailable
 2026-11-29T10:10:00Z,,Program,3,procurement,S,procurement-builder,run_noop,,,,,,,1,usage_unavailable; 4 buy tickets checked, no change; Kijiji re-check T-040 (2 stale mitre-box listings, 0 hacksaw); used_wins=1 (T-040 box+hacksaw, carried)
 2026-11-29T10:40:00Z,,Program,3,retry,S,retry,run_retry,,,,,,,1,usage_unavailable; all 4 builders reported, none blocked; no approved tickets; no job older than 2 nights unresolved (T-011-2/T-012-1 already stale, T-011-3 fresh); appended 3 no-op rows
+2026-11-30T08:20:00Z,T-012,Program,3,library,M,library-builder,rules_added,,,,,,,1,usage_unavailable; 11 verbatim rules from CAR/ACF Model Rocketry Safety Code v1.0 (site-dimension table + rules 1-6/8-10/14), review: opus subagent 16449 tokens (platform)
+2026-11-30T08:20:00Z,T-011,Program,3,library,S,library-builder,job_pending,,,,,,,,usage_unavailable; T-011-3 still pending (laptop off?); no results/ to grade
+2026-11-30T08:20:00Z,,Program,3,library,S,library-builder,stock_check,,,,,,,,usage_unavailable; no vendors.json entries: nothing to refresh
