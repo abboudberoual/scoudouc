@@ -61,3 +61,4 @@ ts,ticket,vehicle,tier,task_type,size,actor,event,tokens_in,tokens_out,cache_rea
 2026-11-30T08:20:00Z,T-012,Program,3,library,M,library-builder,rules_added,,,,,,,1,usage_unavailable; 11 verbatim rules from CAR/ACF Model Rocketry Safety Code v1.0 (site-dimension table + rules 1-6/8-10/14), review: opus subagent 16449 tokens (platform)
 2026-11-30T08:20:00Z,T-011,Program,3,library,S,library-builder,job_pending,,,,,,,,usage_unavailable; T-011-3 still pending (laptop off?); no results/ to grade
 2026-11-30T08:20:00Z,,Program,3,library,S,library-builder,stock_check,,,,,,,,usage_unavailable; no vendors.json entries: nothing to refresh
+2026-11-30T10:10:00Z,,Program,3,procurement,S,procurement-builder,buy_check,,,,,,,1,usage_unavailable; 4 buy tickets; logged 2 owner purchases (T-040 CA$21.69, T-041 ~CA$61) to used_prices.json; Kijiji soldering re-scout T-040: 4 candidates, used_wins=0 (new Mastercraft CA$57.48 cheapest)
