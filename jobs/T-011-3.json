@@ -60,6 +60,6 @@
   "needs_browser": false,
   "created_by": "library-builder (nightly 2026-11-29)",
   "created_at": "2026-11-29T08:20:00Z",
-  "status": "queued",
-  "note": "Replaces the stale T-011-2 remainder. If nar.org also blocks the laptop, mark the result failed with http_status and stop; do not substitute other sites."
+  "status": "stale",
+  "note": "Replaces the stale T-011-2 remainder. If nar.org also blocks the laptop, mark the result failed with http_status and stop; do not substitute other sites. STALE 2026-12-01 (retry): no result after 2 nights. escalate_if already applied by library-builder 1 Dec (tier_fallback: haiku, b1d6f7b): NAR ARC-2027 list dual-sources Estes C6 and E12. No further Haiku redo; full cert sheets remain optional if the laptop runs it."
 }
