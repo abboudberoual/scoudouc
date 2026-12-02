@@ -73,3 +73,4 @@ ts,ticket,vehicle,tier,task_type,size,actor,event,tokens_in,tokens_out,cache_rea
 2026-12-01T10:07:00Z,T-040,Program,3,procurement,S,procurement,scout,,,,,,,,usage_unavailable; Kijiji re-check: 6 station listings unchanged; used_wins=0
 2026-12-01T10:07:00Z,,Program,3,procurement,S,procurement,noop_run,,,,,,,,usage_unavailable; 4 buy tickets unchanged; gates T-024/T-025/T-039 open
 2026-12-01T10:37:00Z,,Program,3,retry,S,retry-builder,retry_run,,,,,,,,usage_unavailable; 4/4 run records present; 0 failures; 0 repairs; 0 infra tickets; job T-011-3 stale (already escalated)
+2026-12-02T08:30:00Z,T-011,Program,3,library,S,library-builder,library_update,,,,,,,,usage_unavailable; AeroTech G8 second source (matrix), stays single-source flagged on burn time; results/ none; vendors.json absent
