@@ -149,9 +149,14 @@
     "url": "https://www.rocketrychallenge.org/wp-content/uploads/Rocket-Motors-Approved-for-ARC-2027-6-Jul-2026.pdf",
     "date": "2026-12-01",
     "what": "checked: motor not listed (implies out of production for ≤F motors); no numeric second source"
+   },
+   {
+    "url": "https://www.thrustcurve.org/motors/cert/60c63bfcb5bc370004713e81/C6_cn.pdf",
+    "date": "2026-12-04",
+    "what": "NAR S&T certification sheet (cert 2007-08-12, 5 motors fired 2007-08-11): 8.76 N·s (σ 0.14), 15.46 N peak, 2.54 s, 3.45 N avg, 12.5 g propellant, initial mass 24.3 g (C6-3) / 25.6 g (C6-5), 8.8 g after firing; copy in data/library/raw/NAR_cert_Quest_C6_2007.pdf"
    }
   ],
-  "tier": "single-source",
+  "tier": "dual-source",
   "raw_file": "data/library/raw/Quest_C6_5f4294d20002e9000000041c.eng",
   "source_url": "https://www.thrustcurve.org/simfiles/5f4294d20002e9000000041c/",
   "source_date": "2026-11-26",
@@ -161,7 +166,9 @@
    "source": "https://www.rocketrychallenge.org/wp-content/uploads/Rocket-Motors-Approved-for-ARC-2027-6-Jul-2026.pdf",
    "as_of": "2026-06-29",
    "note": "not on the NAR ARC 2027 certified list (as of 2026-06-29), which lists only motors in current production up to F class and 80 N average"
-  }
+  },
+  "cert_sheet": "data/library/raw/NAR_cert_Quest_C6_2007.pdf",
+  "flag": "NAR cert sheet agrees exactly on impulse, peak, burn and avg thrust (the thrustcurve summary is derived from it, so the second source is the cert measurement, not an independent firing). Disagrees on mass: propellant 12.5 g (cert) vs 12 g (4 %) and total 24.3–25.6 g (cert, by delay) vs 21 g in the library (14–18 % low) — use the cert mass for sims. Applies to the 2007 \"Made in China\" motors only; not on the NAR ARC-2027 list (likely out of production)."
  },
  {
   "designation": "Estes C6",
@@ -479,9 +486,14 @@
     "url": "https://www.rocketrychallenge.org/wp-content/uploads/Rocket-Motors-Approved-for-ARC-2027-6-Jul-2026.pdf",
     "date": "2026-12-01",
     "what": "checked: motor not listed (implies out of production for ≤F motors); no numeric second source"
+   },
+   {
+    "url": "https://www.thrustcurve.org/motors/cert/60c63bfdb5bc370004713eb8/C6.pdf",
+    "date": "2026-12-04",
+    "what": "NAR S&T certification sheet (cert 1999-08-29): 9.98 N·s (σ 0.23), 21.10 N peak, 1.32 s, 7.56 N avg, 7.0 g propellant, 13 x 83 mm, initial mass 14.8–15.5 g by delay; copy in data/library/raw/NAR_cert_Apogee_C6_1999.pdf"
    }
   ],
-  "tier": "single-source",
+  "tier": "dual-source",
   "raw_file": "data/library/raw/Apogee_C6_5f4294d20002e90000000491.eng",
   "source_url": "https://www.thrustcurve.org/simfiles/5f4294d20002e90000000491/",
   "source_date": "2026-11-26",
@@ -491,7 +503,9 @@
    "source": "https://www.rocketrychallenge.org/wp-content/uploads/Rocket-Motors-Approved-for-ARC-2027-6-Jul-2026.pdf",
    "as_of": "2026-06-29",
    "note": "not on the NAR ARC 2027 certified list (as of 2026-06-29), which lists only motors in current production up to F class and 80 N average"
-  }
+  },
+  "cert_sheet": "data/library/raw/NAR_cert_Apogee_C6_1999.pdf",
+  "flag": "NAR cert sheet agrees exactly on every value (the RASP file says it was made from the NAR data, so the second source is the cert measurement, not an independent firing). 13 mm motor: does not fit the 18/24/29 mm mounts. Cert from 1999; not on the NAR ARC-2027 list (likely out of production)."
  },
  {
   "designation": "Estes E12",
@@ -839,21 +853,27 @@
     "url": "https://www.rocketrychallenge.org/wp-content/uploads/Rocket-Motors-Approved-for-ARC-2027-6-Jul-2026.pdf",
     "date": "2026-12-01",
     "what": "checked: motor not listed (implies out of production for ≤F motors); no numeric second source"
+   },
+   {
+    "url": "https://www.thrustcurve.org/motors/cert/60c63bfdb5bc370004713ea7/E12JRC.pdf",
+    "date": "2026-12-04",
+    "what": "NAR S&T certification sheet E12J-RC (cert 1997-01-19, tested 1996-12): certified 36 N·s; static test 34.22 N·s (σ 1.89), 18.33 N peak, 3.05 s, 11.22 N avg, 30.3 g propellant, 59.4 g initial, 33.0 g after firing; copy in data/library/raw/NAR_cert_AeroTech_E12J-RC_1997.pdf"
    }
   ],
-  "tier": "single-source",
+  "tier": "dual-source",
   "raw_file": "data/library/raw/AeroTech_E12_5f4294d20002e9000000044e.eng",
   "source_url": "https://www.thrustcurve.org/simfiles/5f4294d20002e9000000044e/",
   "source_date": "2026-11-26",
   "second_source_needed": "NAR/TRA certification sheet (nar.org blocked from cloud) for every numeric value",
-  "flag": "impulse 34.22 vs matrix 36 N·s (5.2 %, matrix value looks rounded); avg, max, burn, masses agree; reload: needs RMS-R/C 24/40 case",
+  "flag": "5.2 % impulse gap explained by the NAR cert sheet: 36 N·s is the certified (labelled) value, which the AeroTech matrix repeats; 34.22 N·s is the measured static-test mean (σ 1.89 N·s), which thrustcurve uses. All other values agree exactly across cert, matrix and thrustcurve. Sims use 34.22. Reload: needs RMS-R/C 24/40 case.",
   "reload_case": "RMS-R/C 24/40",
   "in_production": {
    "status": "unlikely",
    "source": "https://www.rocketrychallenge.org/wp-content/uploads/Rocket-Motors-Approved-for-ARC-2027-6-Jul-2026.pdf",
    "as_of": "2026-06-29",
    "note": "not on the NAR ARC 2027 certified list (as of 2026-06-29), which lists only motors in current production up to F class and 80 N average"
-  }
+  },
+  "cert_sheet": "data/library/raw/NAR_cert_AeroTech_E12J-RC_1997.pdf"
  },
  {
   "designation": "Estes E16",
