@@ -79,3 +79,12 @@ ts,ticket,vehicle,tier,task_type,size,actor,event,tokens_in,tokens_out,cache_rea
 2026-12-02T10:20:00Z,,Program,3,procurement,S,procurement-builder,procurement_run,,,,,,,,usage_unavailable; no-op; 4 buy tickets; candidates_found=6 used_wins=0 (T-040 soldering station, Kijiji unchanged)
 2026-12-02T10:37:00Z,,Program,3,retry,S,retry-builder,retry_run,,,,,,,,usage_unavailable; 4/4 run records present; 0 failures; 0 repairs; 0 infra tickets; no approved tickets; jobs all stale/superseded already
 2026-12-04T08:40:00Z,T-011,Program,3,library,S,library-builder,library_update,,,,,,,,usage_unavailable; NAR cert sheets (thrustcurve mirror): Quest C6, Apogee C6, AeroTech E12 → dual-source; G8 still single-source; results/ none; vendors.json absent
+2026-12-03T07:50:00Z,,Program,3,regression,S,sim-builder,regression_rerun,,,,,,,1,usage_unavailable; motors.json metadata change 103fad7; 12 cases identical; no approved tickets; no-op run (row not committed)
+2026-12-03T08:20:00Z,T-011,Program,3,library,S,library-builder,noop_run,,,,,,,,usage_unavailable; results/ none; 0 approved library tickets; vendors.json absent; archive NAR page has no cert sheets; snapshot refreshed
+2026-12-03T09:17:00Z,,Program,3,code,S,code-builder,noop_run,,,,,,,,usage_unavailable; 0 approved / 0 in_review tickets; 0 open PRs
+2026-12-03T10:20:00Z,,Program,3,procurement,S,procurement-builder,procurement_run,,,,,,,,usage_unavailable; no-op; 4 buy tickets; candidates_found=6 used_wins=0 (T-040 soldering station, Kijiji unchanged)
+2026-12-03T10:37:00Z,,Program,3,retry,S,retry-builder,retry_run,,,,,,,,usage_unavailable; 4/4 run records present; 0 failures; 0 repairs; 0 infra tickets; no approved tickets; push to main refused by permission classifier so rows carried in run record
+2026-12-04T07:40:00Z,,Program,3,regression,S,sim-builder,noop,,,,,,,0,usage_unavailable; main unchanged since 1ea0c38; no approved tickets; no-op run (row not committed)
+2026-12-04T09:18:13Z,,Program,3,code,S,code-builder,noop_run,,,,,,,,usage_unavailable; 0 approved / 0 in_review tickets; 0 open PRs; changelog has #7-#13
+2026-12-04T10:15:00Z,,Program,3,procurement,S,procurement-builder,procurement_run,,,,,,,,usage_unavailable; no-op; 4 buy tickets; candidates_found=6 used_wins=0 (T-040 Kijiji unchanged)
+2026-12-04T10:37:00Z,,Program,3,retry,S,retry-builder,retry_run,,,,,,,,usage_unavailable; 4/4 run records present; 0 failures; 0 repairs; 0 infra tickets; no approved tickets; jobs all stale/superseded; appended 12-03 carried rows
