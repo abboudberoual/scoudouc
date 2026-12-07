@@ -99,3 +99,7 @@ ts,ticket,vehicle,tier,task_type,size,actor,event,tokens_in,tokens_out,cache_rea
 2026-12-06T10:10:00Z,,Program,3,procurement,S,procurement-builder,procurement_run,,,,,,,,usage_unavailable; no-op; 4 buy tickets; candidates_found=6 used_wins=0 (T-040 Kijiji unchanged)
 2026-12-06T10:40:00Z,,Program,3,retry,S,retry-builder,retry_run,,,,,,,,usage_unavailable; 4/4 run records present; 0 failures; 0 repairs; 0 infra tickets; no approved tickets; jobs all stale/superseded
 2026-12-07T08:19:20Z,T-011,Program,3,library,S,library-builder,library_run,,,,,,,,usage_unavailable; G8 third data point (older thrustcurve cert curve) added; tier stays single-source; no vendors.json so no stock check; 0 results to grade
+2026-12-07T07:40:00Z,,Program,3,regression,S,sim-builder,noop,,,,,,,0,usage_unavailable; no sim/motors.json change since 39e31e5; no approved tickets; no-op run (row not committed)
+2026-12-07T09:17:00Z,,Program,3,code,S,code-builder,noop_run,,,,,,,,usage_unavailable; 0 approved / 0 in_review tickets; 0 open PRs; main CI success
+2026-12-07T10:10:00Z,,Program,3,procurement,S,procurement-builder,procurement_run,,,,,,,,usage_unavailable; no-op; 4 buy tickets; candidates_found=6 used_wins=0 (T-040 Kijiji unchanged)
+2026-12-07T10:40:00Z,,Program,3,retry,S,retry-builder,retry_run,,,,,,,,usage_unavailable; 4/4 run records present; 0 failures; 0 repairs; 0 infra tickets; no approved tickets; jobs all stale/superseded
