@@ -1471,17 +1471,22 @@
     "url": "https://cdn.shopify.com/s/files/1/0615/7592/1878/files/AeroTech_Master_Motor_Matrix_4-2-23.pdf",
     "date": "2026-12-02",
     "what": "AeroTech Master Motor Matrix (4/2/23), row G8ST-P (29 mm DMS single use, plugged): 130 N·s, 8.0 N avg, 7.9 N peak, 17.81 s, 83.4 g propellant, 157.1 g total, 147 mm"
+   },
+   {
+    "url": "https://www.thrustcurve.org/api/v1/download.json",
+    "date": "2026-12-07",
+    "what": "thrustcurve.org older RASP cert file 5f4294d20002e900000008a2 ('AT G8 End Burner Super Thunder'; copy in data/library/raw/): 153 mm, 93 g propellant, 154.1 g total, last sample 17.27 s, peak 10.40 N, trapezoid impulse 138.1 N·s. Same site as the primary; not counted as independent."
    }
   ],
   "tier": "single-source",
   "raw_file": "data/library/raw/AeroTech_G8_60159fcfb94d0e00040a8435.eng",
   "source_url": "https://www.thrustcurve.org/simfiles/60159fcfb94d0e00040a8435/",
   "source_date": "2026-11-26",
-  "second_source_needed": "TRA certification sheet (tripoli.org 403 from cloud) for burn_s, avg_thrust_N, length_mm",
+  "second_source_needed": "TRA certification sheet (tripoli.org 403 from cloud; thrustcurve.org HTML now behind a Cloudflare challenge, API still open) or our own static fire, for burn_s, avg_thrust_N, length_mm",
   "in_production": {
    "status": "unknown",
    "note": "G class is outside the NAR ARC list's scope"
   },
-  "flag": "matrix agrees on total impulse (130 vs 129.99 N·s), max thrust (7.9 vs 7.85 N), propellant (83.4 g) and total mass (157.1 g); disagrees on burn time (17.81 vs 19.81 s, 10 %; one digit apart, may be a typo) and so on avg thrust (8.0 N is the class designation; 130/19.81 = 6.56 N), and on length (147 vs 156 mm); the matrix row is internally inconsistent (peak 7.9 < avg 8.0). Tier stays single-source until a TRA cert sheet breaks the tie on burn time. Plugged: no ejection charge."
+  "flag": "matrix agrees on total impulse (130 vs 129.99 N·s), max thrust (7.9 vs 7.85 N), propellant (83.4 g) and total mass (157.1 g); disagrees on burn time (17.81 vs 19.81 s, 10 %; one digit apart, may be a typo) and so on avg thrust (8.0 N is the class designation; 130/19.81 = 6.56 N), and on length (147 vs 156 mm); the matrix row is internally inconsistent (peak 7.9 < avg 8.0). Tier stays single-source until a TRA cert sheet breaks the tie on burn time. Plugged: no ejection charge. 7 Dec: an older thrustcurve cert curve (raw/AeroTech_G8_5f4294d20002e900000008a2.eng) ends at 17.27 s, which leans toward the matrix's 17.81 s, but gives 138 N·s, 93 g propellant, 153 mm, so it disagrees with both on other values. Three sources, three answers: do not use this curve in a sim until a TRA cert sheet or our own static fire settles it."
  }
 ]
