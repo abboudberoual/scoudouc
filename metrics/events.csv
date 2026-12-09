@@ -108,3 +108,8 @@ ts,ticket,vehicle,tier,task_type,size,actor,event,tokens_in,tokens_out,cache_rea
 2026-12-08T09:17:00Z,,Program,3,code,S,code-builder,noop_run,,,,,,,,usage_unavailable; 0 approved / 0 in_review tickets; 0 open PRs; main CI success
 2026-12-08T10:10:00Z,,Program,3,procurement,S,procurement-builder,procurement_run,,,,,,,,usage_unavailable; no-op; 4 buy tickets; candidates_found=6 used_wins=0 (T-040 Kijiji unchanged)
 2026-12-08T10:40:00Z,,Program,3,retry,S,retry-builder,retry_run,,,,,,,,usage_unavailable; 4/4 run records present; 0 failures; 0 repairs; 0 infra tickets; no approved tickets; jobs all stale/superseded
+2026-12-09T07:40:00Z,,Program,3,regression,S,sim-builder,noop,,,,,,,0,usage_unavailable; no sim/ or motors.json change since be2904d; no approved tickets; no-op run (row not committed)
+2026-12-09T08:20:00Z,T-011,Program,3,library,S,library-builder,noop_run,,,,,,,,usage_unavailable; validate 0 problems; G8 third thrustcurve file is the RockSim copy of the 7 Dec curve (not independent); tripoli.org 403; no results; no vendors.json
+2026-12-09T09:17:00Z,,Program,3,code,S,code-builder,noop_run,,,,,,,,usage_unavailable; 0 approved / 0 in_review tickets; 0 open PRs; main CI success
+2026-12-09T10:10:00Z,,Program,3,procurement,S,procurement-builder,procurement_run,,,,,,,,usage_unavailable; no-op; 4 buy tickets; candidates_found=6 used_wins=0 (T-040 Kijiji unchanged)
+2026-12-09T10:40:00Z,,Program,3,retry,S,retry-builder,retry_run,,,,,,,,usage_unavailable; 4/4 run records present; 0 failures; 0 repairs; 0 infra tickets; no approved tickets; jobs all stale/superseded
